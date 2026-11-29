@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Jakub 👋
 
-<!--
-**jakubsurowiec312-commits/jakubsurowiec312-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small, practical digital products: tools and templates that solve one problem well instead of trying to do everything. Everything I make is instant-download or runs in the browser — no subscriptions, no accounts to remember.
 
-Here are some ideas to get you started:
+🛒 **Store:** [payhip.com/HelooYiv](https://payhip.com/HelooYiv)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured
+
+### 🧾 PlainInvoice — invoices without an account
+A no-signup PDF invoice generator for freelancers and small businesses. Type, preview, download; the invoice data never leaves your browser. Free to use, one-time €19 to remove the footer line.
+
+- Live app: https://plaininvoice-tp1plm-preview.freebuff.site/
+- Code: [plaininvoice](https://github.com/jakubsurowiec312-commits/plaininvoice)
+
+## Products
+
+| Product | What it is | Price |
+| --- | --- | --- |
+| [The Everyday Reset Kit](https://github.com/jakubsurowiec312-commits/everyday-reset-kit) | Printable worksheets for money, time and everyday organisation | $9.99 |
+| [The Architecture of Effectiveness](https://github.com/jakubsurowiec312-commits/architecture-of-effectiveness) | 90-day productivity system: energy audit, milestone blueprint, deep work protocol | $22 |
+| [40 AI Prompts for Small Service Businesses](https://github.com/jakubsurowiec312-commits/ai-prompts-small-service-businesses) | Copy-and-paste prompts for quotes, follow-ups, reviews and late payments | $12 |
+
+Each repository is the public product page: what is inside, format and a direct link to buy. The paid files themselves live on Payhip.
+
+## How I work
+
+- One problem per product, explained in plain language.
+- Privacy by default — client data stays on your device wherever possible.
+- Honest product pages: what you get, what you don't, and what it costs.
+
+## Contact
+
+- Store & support: https://payhip.com/HelooYiv/contact
+- Instagram: [@sim390256](https://instagram.com/sim390256) · TikTok: [@wariacikwariacik3](https://tiktok.com/@wariacikwariacik3)
