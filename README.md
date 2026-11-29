@@ -1,7 +1,13 @@
 # Hi, I'm Jakub 👋
 
+<p align="center">
+  <a href="https://jakubsurowiec312-commits.github.io/"><img src="https://img.shields.io/badge/🛒%20All%20products-one%20page-2563eb?style=for-the-badge" alt="All products on one page"></a>
+  <a href="https://payhip.com/b/Lh8E5"><img src="https://img.shields.io/badge/🔥%20Bundle-%2435-f59e0b?style=for-the-badge" alt="Bundle $35"></a>
+</p>
+
 I build small, practical digital products: tools and templates that solve one problem well instead of trying to do everything. Everything I make is instant-download or runs in the browser — no subscriptions, no accounts to remember.
 
+🗂️ **Everything on one page:** [jakubsurowiec312-commits.github.io](https://jakubsurowiec312-commits.github.io/)
 🛒 **Store:** [payhip.com/HelooYiv](https://payhip.com/HelooYiv)
 
 ## 🔥 Current offers
