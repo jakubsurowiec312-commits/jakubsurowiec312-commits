@@ -8,7 +8,7 @@ I build small, practical digital products: tools and templates that solve one pr
 
 | Offer | What you get | Price |
 | --- | --- | --- |
-| **[Quick-Start Swipe File bundle](https://payhip.com/b/Lh8E5)** | 15 real-world examples & fill-in templates **+** the full 40 AI Prompts pack | **$20** ~~$35~~ |
+| **[Quick-Start Swipe File bundle](https://payhip.com/b/Lh8E5)** | 15 real-world examples & fill-in templates **+** the full 40 AI Prompts pack | **$35** |
 | [40 AI Prompts for Small Service Businesses](https://payhip.com/b/KRhQz) | 40 copy-and-paste prompts for quotes, follow-ups, reviews, late payments | $12 *(on sale)* |
 | [The Everyday Reset Kit](https://payhip.com/b/Uf6i4) | Printable worksheets for money, time and everyday organisation | $9.99 *(on sale)* |
 | [The Architecture of Effectiveness](https://payhip.com/b/iwvl2) | 90-day system: energy audit, milestone blueprint, deep work protocol | $22 *(on sale)* |
@@ -27,7 +27,7 @@ A no-signup PDF invoice generator for freelancers and small businesses. Type, pr
 
 | Product | What it is | Price |
 | --- | --- | --- |
-| [Quick-Start Swipe File (bundle)](https://github.com/jakubsurowiec312-commits/quick-start-swipe-file) | 15 examples & templates + the 40-prompt pack | $20 |
+| [Quick-Start Swipe File (bundle)](https://github.com/jakubsurowiec312-commits/quick-start-swipe-file) | 15 examples & templates + the 40-prompt pack | $35 |
 | [40 AI Prompts for Small Service Businesses](https://github.com/jakubsurowiec312-commits/ai-prompts-small-service-businesses) | Copy-and-paste prompts for customer messages | $12 |
 | [The Everyday Reset Kit](https://github.com/jakubsurowiec312-commits/everyday-reset-kit) | Printable worksheets for money, time and everyday organisation | $9.99 |
 | [The Architecture of Effectiveness](https://github.com/jakubsurowiec312-commits/architecture-of-effectiveness) | 90-day productivity system: energy audit, milestone blueprint, deep work protocol | $22 |
