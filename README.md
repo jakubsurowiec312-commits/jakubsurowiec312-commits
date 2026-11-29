@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://jakubsurowiec312-commits.github.io/"><img src="https://img.shields.io/badge/🛒%20All%20products-one%20page-2563eb?style=for-the-badge" alt="All products on one page"></a>
+  <a href="https://jakubsurowiec312-commits.github.io/quote-craft/"><img src="https://img.shields.io/badge/Free-quote%20generator-0f172a?style=for-the-badge" alt="Free quote generator"></a>
   <a href="https://payhip.com/b/Lh8E5"><img src="https://img.shields.io/badge/🔥%20Bundle-%2435-f59e0b?style=for-the-badge" alt="Bundle $35"></a>
 </p>
 
@@ -9,6 +10,16 @@ I build small, practical digital products: tools and templates that solve one pr
 
 🗂️ **Everything on one page:** [jakubsurowiec312-commits.github.io](https://jakubsurowiec312-commits.github.io/)
 🛒 **Store:** [payhip.com/HelooYiv](https://payhip.com/HelooYiv)
+
+## 🆓 Free tools (no account, no trial)
+
+| Tool | What it does |
+| --- | --- |
+| **[QuoteCraft](https://jakubsurowiec312-commits.github.io/quote-craft/)** | Fill a job in once → professional quote, follow-up, payment reminder and review request. Copy or print to PDF. |
+| **[RateRight](https://jakubsurowiec312-commits.github.io/rate-right/)** | Target income in → hourly rate, day rate and minimum job price out, counting only billable hours. |
+| **[PlainInvoice](https://plaininvoice-tp1plm-preview.freebuff.site/)** | Clean PDF invoice in two minutes. No sign-up; client data never leaves the browser. |
+
+All three are open source on this profile, run entirely in your browser and send nothing to a server.
 
 ## 🔥 Current offers
 
@@ -19,15 +30,7 @@ I build small, practical digital products: tools and templates that solve one pr
 | [The Everyday Reset Kit](https://payhip.com/b/Uf6i4) | Printable worksheets for money, time and everyday organisation | $9.99 *(on sale)* |
 | [The Architecture of Effectiveness](https://payhip.com/b/iwvl2) | 90-day system: energy audit, milestone blueprint, deep work protocol | $22 *(on sale)* |
 
-Start with the bundle if you run a service business; start with the Reset Kit if you mostly want your week under control.
-
-## Featured
-
-### 🧾 PlainInvoice — invoices without an account
-A no-signup PDF invoice generator for freelancers and small businesses. Type, preview, download; the invoice data never leaves your browser. Free to use, one-time €19 to remove the footer line.
-
-- Live app: https://plaininvoice-tp1plm-preview.freebuff.site/
-- Code: [plaininvoice](https://github.com/jakubsurowiec312-commits/plaininvoice)
+Start with the free tools, then buy the bundle if you want the answers to the hard conversations — "too expensive", no-shows, refunds, price rises, late payments.
 
 ## Products
 
@@ -45,6 +48,7 @@ Each repository is the public product page: what is inside, format and a direct 
 - One problem per product, explained in plain language.
 - Privacy by default — client data stays on your device wherever possible.
 - Honest product pages: what you get, what you don't, and what it costs.
+- Free tools first: you should be able to try the useful part before paying for anything.
 
 ## Contact
 
