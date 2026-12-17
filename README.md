@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://jakubsurowiec312-commits.github.io/"><img src="https://img.shields.io/badge/🛒%20All%20products-one%20page-2563eb?style=for-the-badge" alt="All products on one page"></a>
+  <a href="https://the-90-day-planner-qlepp8.freebuff.site"><img src="https://img.shields.io/badge/Free-90--Day%20Planner-1f4037?style=for-the-badge" alt="Free 90-Day Planner"></a>
   <a href="https://jakubsurowiec312-commits.github.io/quote-craft/"><img src="https://img.shields.io/badge/Free-quote%20generator-0f172a?style=for-the-badge" alt="Free quote generator"></a>
   <a href="https://payhip.com/b/Lh8E5"><img src="https://img.shields.io/badge/🔥%20Bundle-%2435-f59e0b?style=for-the-badge" alt="Bundle $35"></a>
 </p>
@@ -20,6 +21,12 @@ I build small, practical digital products: tools and templates that solve one pr
 | **[PlainInvoice](https://plaininvoice-tp1plm-preview.freebuff.site/)** | Clean PDF invoice in two minutes. No sign-up; client data never leaves the browser. |
 
 All three are open source on this profile, run entirely in your browser and send nothing to a server.
+
+## 📄 Free download
+
+| Product | What it is | Price |
+| --- | --- | --- |
+| **[The 90-Day Planner](https://the-90-day-planner-qlepp8.freebuff.site)** · [GitHub](https://github.com/jakubsurowiec312-commits/90-day-planner) | 13-page printable A4 planner: one goal, 90 days, 15 minutes a week. Goal card, habit trackers, 90-day chain and weekly review. | **Free PDF** |
 
 ## 🔥 Current offers
 
