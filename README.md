@@ -2,9 +2,9 @@
 
 <p align="center">
   <a href="https://jakubsurowiec312-commits.github.io/"><img src="https://img.shields.io/badge/🛒%20All%20products-one%20page-2563eb?style=for-the-badge" alt="All products on one page"></a>
-  <a href="https://the-90-day-planner-qlepp8.freebuff.site"><img src="https://img.shields.io/badge/Free-90--Day%20Planner-1f4037?style=for-the-badge" alt="Free 90-Day Planner"></a>
+  <a href="https://payhip.com/HelooYiv"><img src="https://img.shields.io/badge/Store-HelooYiv-131722?style=for-the-badge" alt="HelooYiv store on Payhip"></a>
   <a href="https://jakubsurowiec312-commits.github.io/quote-craft/"><img src="https://img.shields.io/badge/Free-quote%20generator-0f172a?style=for-the-badge" alt="Free quote generator"></a>
-  <a href="https://payhip.com/b/Lh8E5"><img src="https://img.shields.io/badge/🔥%20Bundle-%2435-f59e0b?style=for-the-badge" alt="Bundle $35"></a>
+  <a href="https://jakubsurowiec312-commits.github.io/rate-right/"><img src="https://img.shields.io/badge/Free-rate%20calculator-1f4037?style=for-the-badge" alt="Free rate calculator"></a>
 </p>
 
 I build small, practical digital products: tools and templates that solve one problem well instead of trying to do everything. Everything I make is instant-download or runs in the browser — no subscriptions, no accounts to remember.
@@ -12,43 +12,34 @@ I build small, practical digital products: tools and templates that solve one pr
 🗂️ **Everything on one page:** [jakubsurowiec312-commits.github.io](https://jakubsurowiec312-commits.github.io/)
 🛒 **Store:** [payhip.com/HelooYiv](https://payhip.com/HelooYiv)
 
+## 🛒 Shop — 13 digital packs, one-time prices
+
+| Product | What it is | Price |
+| --- | --- | --- |
+| **[The 90-Day Planner](https://payhip.com/b/xKvIy)** | 13-page printable A4 planner: one goal, 90 days, 15 minutes a week | **$9** |
+| **[CartGuard](https://payhip.com/b/3FmhB)** | 30-point checkout audit for small shops | $29.99 |
+| **[Clearbook](https://payhip.com/b/1DGE2)** | Offline personal budget app in a single file | $25 |
+| **[Kosztróż](https://payhip.com/b/9Pxa0)** | E-commerce checkout & funnel monitoring playbook | $22.99 |
+| **[The Architecture of Effectiveness](https://payhip.com/b/iwvl2)** | 90-day productivity system: energy audit, milestone blueprint, deep work protocol | $22 |
+| **[Store Speed Checklist](https://payhip.com/b/bzH0k)** | 15 impact-ranked speed checks + scoring sheet | $15 |
+| **[The Angry Customer Playbook](https://payhip.com/b/xoQJB)** | 40 copy-paste replies for 8 stressful customer situations | $14 |
+| **[The Ghosted Cart Recovery Kit](https://payhip.com/b/uKRLj)** | 12 win-back emails, 15 SMS templates, 50 subject lines | $14 |
+| **[Post-Purchase Survey Kit](https://payhip.com/b/TRzEF)** | 6 questions that show what almost stopped your buyers | $14 |
+| **[Shipping & Returns Policy Pack](https://payhip.com/b/uLcEd)** | 3 plain-language policy templates + decision worksheet | $12 |
+| **[40 AI Prompts for Small Service Businesses](https://payhip.com/b/KRhQz)** | 40 copy-and-paste prompts for quotes, follow-ups, reviews, late payments | $12 |
+| **[The Everyday Reset Kit](https://payhip.com/b/Uf6i4)** | 13 printable worksheets for money, time and everyday organisation | $9.99 |
+| **[Checkout Copy Swipe File](https://payhip.com/b/JceCo)** | 12 lines that remove checkout hesitation + tracking sheet | $7 |
+
+Every product is a digital download. Checkout, payment and delivery are handled by Payhip.
+
 ## 🆓 Free tools (no account, no trial)
 
 | Tool | What it does |
 | --- | --- |
 | **[QuoteCraft](https://jakubsurowiec312-commits.github.io/quote-craft/)** | Fill a job in once → professional quote, follow-up, payment reminder and review request. Copy or print to PDF. |
 | **[RateRight](https://jakubsurowiec312-commits.github.io/rate-right/)** | Target income in → hourly rate, day rate and minimum job price out, counting only billable hours. |
-| **[PlainInvoice](https://plaininvoice-tp1plm-preview.freebuff.site/)** | Clean PDF invoice in two minutes. No sign-up; client data never leaves the browser. |
 
-All three are open source on this profile, run entirely in your browser and send nothing to a server.
-
-## 📄 Free download
-
-| Product | What it is | Price |
-| --- | --- | --- |
-| **[The 90-Day Planner](https://the-90-day-planner-qlepp8.freebuff.site)** · [GitHub](https://github.com/jakubsurowiec312-commits/90-day-planner) | 13-page printable A4 planner: one goal, 90 days, 15 minutes a week. Goal card, habit trackers, 90-day chain and weekly review. | **Free PDF** |
-
-## 🔥 Current offers
-
-| Offer | What you get | Price |
-| --- | --- | --- |
-| **[Quick-Start Swipe File bundle](https://payhip.com/b/Lh8E5)** | 15 real-world examples & fill-in templates **+** the full 40 AI Prompts pack | **$35** |
-| [40 AI Prompts for Small Service Businesses](https://payhip.com/b/KRhQz) | 40 copy-and-paste prompts for quotes, follow-ups, reviews, late payments | $12 *(on sale)* |
-| [The Everyday Reset Kit](https://payhip.com/b/Uf6i4) | Printable worksheets for money, time and everyday organisation | $9.99 *(on sale)* |
-| [The Architecture of Effectiveness](https://payhip.com/b/iwvl2) | 90-day system: energy audit, milestone blueprint, deep work protocol | $22 *(on sale)* |
-
-Start with the free tools, then buy the bundle if you want the answers to the hard conversations — "too expensive", no-shows, refunds, price rises, late payments.
-
-## Products
-
-| Product | What it is | Price |
-| --- | --- | --- |
-| [Quick-Start Swipe File (bundle)](https://github.com/jakubsurowiec312-commits/quick-start-swipe-file) | 15 examples & templates + the 40-prompt pack | $35 |
-| [40 AI Prompts for Small Service Businesses](https://github.com/jakubsurowiec312-commits/ai-prompts-small-service-businesses) | Copy-and-paste prompts for customer messages | $12 |
-| [The Everyday Reset Kit](https://github.com/jakubsurowiec312-commits/everyday-reset-kit) | Printable worksheets for money, time and everyday organisation | $9.99 |
-| [The Architecture of Effectiveness](https://github.com/jakubsurowiec312-commits/architecture-of-effectiveness) | 90-day productivity system: energy audit, milestone blueprint, deep work protocol | $22 |
-
-Each repository is the public product page: what is inside, format and a direct link to buy. The paid files themselves live on Payhip.
+Both are open source on this profile, run entirely in your browser and send nothing to a server.
 
 ## How I work
 
