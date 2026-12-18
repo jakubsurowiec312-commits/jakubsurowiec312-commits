@@ -1,25 +1,25 @@
-# Hi, I'm Jakub 👋
+# Hi, I'm Jakub đź‘‹
 
 <p align="center">
-  <a href="https://jakubsurowiec312-commits.github.io/"><img src="https://img.shields.io/badge/🛒%20All%20products-one%20page-2563eb?style=for-the-badge" alt="All products on one page"></a>
-  <a href="https://payhip.com/HelooYiv"><img src="https://img.shields.io/badge/Store-HelooYiv-131722?style=for-the-badge" alt="HelooYiv store on Payhip"></a>
+  <a href="https://jakubsurowiec312-commits.github.io/"><img src="https://img.shields.io/badge/đź›’%20All%20products-one%20page-2563eb?style=for-the-badge" alt="All products on one page"></a>
+  <a href="https://payhip.com/Cartrounds"><img src="https://img.shields.io/badge/Store-Cartrounds-131722?style=for-the-badge" alt="Cartrounds store on Payhip"></a>
   <a href="https://jakubsurowiec312-commits.github.io/quote-craft/"><img src="https://img.shields.io/badge/Free-quote%20generator-0f172a?style=for-the-badge" alt="Free quote generator"></a>
   <a href="https://jakubsurowiec312-commits.github.io/rate-right/"><img src="https://img.shields.io/badge/Free-rate%20calculator-1f4037?style=for-the-badge" alt="Free rate calculator"></a>
 </p>
 
-I build small, practical digital products: tools and templates that solve one problem well instead of trying to do everything. Everything I make is instant-download or runs in the browser — no subscriptions, no accounts to remember.
+I build small, practical digital products: tools and templates that solve one problem well instead of trying to do everything. Everything I make is instant-download or runs in the browser â€” no subscriptions, no accounts to remember.
 
-🗂️ **Everything on one page:** [jakubsurowiec312-commits.github.io](https://jakubsurowiec312-commits.github.io/)
-🛒 **Store:** [payhip.com/HelooYiv](https://payhip.com/HelooYiv)
+đź—‚ď¸Ź **Everything on one page:** [jakubsurowiec312-commits.github.io](https://jakubsurowiec312-commits.github.io/)
+đź›’ **Store:** [payhip.com/Cartrounds](https://payhip.com/Cartrounds)
 
-## 🛒 Shop — 13 digital packs, one-time prices
+## đź›’ Shop â€” 13 digital packs, one-time prices
 
 | Product | What it is | Price |
 | --- | --- | --- |
 | **[The 90-Day Planner](https://payhip.com/b/xKvIy)** | 13-page printable A4 planner: one goal, 90 days, 15 minutes a week | **$9** |
 | **[CartGuard](https://payhip.com/b/3FmhB)** | 30-point checkout audit for small shops | $29.99 |
 | **[Clearbook](https://payhip.com/b/1DGE2)** | Offline personal budget app in a single file | $25 |
-| **[Kosztróż](https://payhip.com/b/9Pxa0)** | E-commerce checkout & funnel monitoring playbook | $22.99 |
+| **[KosztrĂłĹĽ](https://payhip.com/b/9Pxa0)** | E-commerce checkout & funnel monitoring playbook | $22.99 |
 | **[The Architecture of Effectiveness](https://payhip.com/b/iwvl2)** | 90-day productivity system: energy audit, milestone blueprint, deep work protocol | $22 |
 | **[Store Speed Checklist](https://payhip.com/b/bzH0k)** | 15 impact-ranked speed checks + scoring sheet | $15 |
 | **[The Angry Customer Playbook](https://payhip.com/b/xoQJB)** | 40 copy-paste replies for 8 stressful customer situations | $14 |
@@ -32,23 +32,23 @@ I build small, practical digital products: tools and templates that solve one pr
 
 Every product is a digital download. Checkout, payment and delivery are handled by Payhip.
 
-## 🆓 Free tools (no account, no trial)
+## đź†“ Free tools (no account, no trial)
 
 | Tool | What it does |
 | --- | --- |
-| **[QuoteCraft](https://jakubsurowiec312-commits.github.io/quote-craft/)** | Fill a job in once → professional quote, follow-up, payment reminder and review request. Copy or print to PDF. |
-| **[RateRight](https://jakubsurowiec312-commits.github.io/rate-right/)** | Target income in → hourly rate, day rate and minimum job price out, counting only billable hours. |
+| **[QuoteCraft](https://jakubsurowiec312-commits.github.io/quote-craft/)** | Fill a job in once â†’ professional quote, follow-up, payment reminder and review request. Copy or print to PDF. |
+| **[RateRight](https://jakubsurowiec312-commits.github.io/rate-right/)** | Target income in â†’ hourly rate, day rate and minimum job price out, counting only billable hours. |
 
 Both are open source on this profile, run entirely in your browser and send nothing to a server.
 
 ## How I work
 
 - One problem per product, explained in plain language.
-- Privacy by default — client data stays on your device wherever possible.
+- Privacy by default â€” client data stays on your device wherever possible.
 - Honest product pages: what you get, what you don't, and what it costs.
 - Free tools first: you should be able to try the useful part before paying for anything.
 
 ## Contact
 
-- Store & support: https://payhip.com/HelooYiv/contact
-- Instagram: [@sim390256](https://instagram.com/sim390256) · TikTok: [@wariacikwariacik3](https://tiktok.com/@wariacikwariacik3)
+- Store & support: https://payhip.com/Cartrounds/contact
+- Instagram: [@sim390256](https://instagram.com/sim390256) Â· TikTok: [@wariacikwariacik3](https://tiktok.com/@wariacikwariacik3)
